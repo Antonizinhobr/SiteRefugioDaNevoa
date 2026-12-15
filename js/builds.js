@@ -33,6 +33,7 @@ const ADMIN_UIDS = [
   "discord:1037035142860001400",
   "discord:1400218900284571689",
   "discord:743696235248091206",
+  "discord:1509626865810149396"
 ];
 
 const descricoesCustomizadas = {

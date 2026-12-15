@@ -1,6 +1,4 @@
-/* =========================================================
-   TEAMS MOTION ADDON — somente adições, não substitui funções existentes
-   ========================================================= */
+
 (() => {
   if (window.__teamsMotionAddonLoaded) return;
   window.__teamsMotionAddonLoaded = true;
